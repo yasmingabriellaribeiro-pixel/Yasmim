@@ -1,0 +1,168 @@
+:root {
+    --bg-color: #1a1617;
+    --card-bg: #252022;
+    --primary-color: #e28d99;
+    --accent-color: #5c242e;
+    --text-color: #e0d8d8;
+    --subtext-color: #a09597;
+    --border-color: #3d3235;
+    --pinned-border: #f0a8b3;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.bio {
+    font-size: 1.05em;
+    color: var(--subtext-color);
+}
+
+.post {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--primary-color);
+}
+
+/* Destaque para o post fixado */
+.post.pinned {
+    border-left: 5px solid var(--pinned-border);
+    background-color: #2c2427;
+}
+
+.post h2 {
+    margin-top: 10px;
+    color: var(--primary-color);
+}
+
+.date {
+    font-size: 0.85em;
+    color: var(--subtext-color);
+    margin-bottom: 15px;
+    display: block;
+}
+
+.tag {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tag-pinned {
+    background-color: #8c3847;
+    color: #ffffff;
+}
+
+.movie-img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: var(--subtext-color);
+    font-size: 0.9em;
+}
+:root {
+    --bg-color: #1a1617;
+    --card-bg: #252022;
+    --primary-color: #e28d99;
+    --accent-color: #5c242e;
+    --text-color: #e0d8d8;
+    --subtext-color: #a09597;
+    --border-color: #3d3235;
+}
+
+/* Estilo do Card do Post */
+.post {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--primary-color);
+}
+
+.post h2 {
+    margin-top: 10px;
+    color: var(--primary-color);
+}
+
+.date {
+    font-size: 0.85em;
+    color: var(--subtext-color);
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* Estilo da Tag/Etiqueta */
+.tag {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Estilo da Imagem do Post */
+.movie-img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Estilo da Lista de Estilos Musicais */
+.post ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.post ul li {
+    background-color: rgba(255, 255, 255, 0.03);
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
